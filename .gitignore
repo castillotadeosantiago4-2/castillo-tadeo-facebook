@@ -1,0 +1,7 @@
+# Archivos a NO subir a GitHub
+.env
+*.pyc
+__pycache__/
+venv/
+db.sqlite3
+/staticfiles/
